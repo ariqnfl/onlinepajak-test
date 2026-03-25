@@ -5,7 +5,7 @@ Keep this file out of version control (add to .gitignore).
 
 SNOWFLAKE_CONN_PARAMS = {
     "user": "ARIQNFL17",
-    "password": "pCQi3iFZk3RDzQ4",
+    "password": "[PASSWORD]",
     "account": "PIQDTKF-GS84424",
     "warehouse": "COMPUTE_WH",
     "database": "ONLINEPAJAK_DB",
