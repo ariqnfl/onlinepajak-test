@@ -1,0 +1,10 @@
+# Core data pipeline
+snowflake-connector-python[pandas]>=3.0.0
+pandas>=2.0.0
+pyarrow>=12.0.0
+
+# dbt
+dbt-snowflake>=1.7.0
+
+# Airflow (installed in Docker via base image — listed here for reference)
+# apache-airflow==2.9.3

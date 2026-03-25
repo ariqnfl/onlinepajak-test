@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: class_daily_performance
+    description: >
+      Daily class-level performance metrics.
+      Combines student enrollment, attendance, and assessment data.
+    columns:
+      - name: class_id
+        tests: [not_null]
+      - name: date
+        tests: [not_null]
+      - name: total_students
+        tests: [not_null]
+      - name: attendance_rate
+        description: "Ratio of present students to total students (0.0 - 1.0)"

@@ -1,0 +1,45 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: ONLINEPAJAK_DB
+    schema: RAW_DATA
+    tables:
+      - name: RAW_STUDENTS
+        description: "Raw student data ingested from students.csv"
+        columns:
+          - name: STUDENT_ID
+            description: "Unique student identifier"
+            tests:
+              - not_null
+              - unique
+          - name: CLASS_ID
+            tests: [not_null]
+          - name: ENROLLMENT_STATUS
+            tests:
+              - accepted_values:
+                  values: ['ACTIVE', 'INACTIVE']
+
+      - name: RAW_ATTENDANCE
+        description: "Raw attendance data ingested from attendance.csv"
+        columns:
+          - name: ATTENDANCE_ID
+            tests:
+              - not_null
+              - unique
+          - name: STUDENT_ID
+            tests: [not_null]
+          - name: STATUS
+            tests:
+              - accepted_values:
+                  values: ['PRESENT', 'ABSENT']
+
+      - name: RAW_ASSESSMENTS
+        description: "Raw assessment data ingested from assessments.json"
+        columns:
+          - name: ASSESSMENT_ID
+            tests:
+              - not_null
+              - unique
+          - name: STUDENT_ID
+            tests: [not_null]

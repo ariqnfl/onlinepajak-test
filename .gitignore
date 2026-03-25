@@ -1,0 +1,16 @@
+# Credentials
+.env
+
+# Airflow
+logs/
+plugins/
+
+# dbt
+onlinepajak_dbt/target/
+onlinepajak_dbt/dbt_packages/
+onlinepajak_dbt/profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
